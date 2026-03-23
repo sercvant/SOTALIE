@@ -17,3 +17,4 @@ python train_detector.py --data "dataset.yaml" --model "yolov8n.pt" --epochs 50 
 
 ## 4) Inférence + recadrage + numérotation + report
 python infer_and_crop.py --root "PHOTOS" --out "SORTIE" --weights "runs/detect/train/weights/best.pt" --conf 0.25# SOTALIE
+# SOTALIE
