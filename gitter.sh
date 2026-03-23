@@ -1,5 +1,5 @@
 #!/bin/bash
 
 git add .
-git commit -m "Ajout des fichiers" 
+git commit -m "Ajout gitignores" 
 git push -u origin main 
